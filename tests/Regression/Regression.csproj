@@ -13,6 +13,6 @@
     <Compile Include="../../src/Services/SettingsStore.cs" Link="SettingsStore.cs" />
     <Compile Include="../../src/Models/SettingModel.cs" Link="SettingModel.cs" />
     <PackageReference Include="Prism.Core" Version="9.0.537" />
-    <PackageReference Include="YamlDotNet" Version="16.3.0" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 </Project>
